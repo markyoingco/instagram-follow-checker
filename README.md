@@ -39,7 +39,3 @@ Compare your **followers** and **following** to see who doesn't follow you back,
 - Does **not** follow or unfollow anyone, ask for your password, or send results to another website. Do not share console screenshots containing session information.
 - **Not affiliated with Instagram or Meta.** Automated collection can conflict with Instagram's terms. Consider using Instagram's official **Download Your Information** export instead.
 - Tested by the maintainer in **November 2026**; future compatibility is not guaranteed.
-
-## Credits
-
-Inspired by the original [Instagram follower/following script by Abir Taheer](https://gist.github.com/abir-taheer/0d3f1313def5eec6b78399c0fb69e4b1) and its community discussion. This version adds logged-in account detection, pagination checks, clearer output, and error handling. The original work is credited here; any redistribution of third-party code must respect its licensing and permissions.
